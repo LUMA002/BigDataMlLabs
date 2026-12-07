@@ -4,4 +4,5 @@
   <Project Path="BigDataMlLabs.Lab2.Trainer/BigDataMlLabs.Lab2.Trainer.csproj" />
   <Project Path="BigDataMlLabs.Lab2.Predictor/BigDataMlLabs.Lab2.Predictor.csproj" />
   <Project Path="BigDataMlLabs.Lab3.Trainer/BigDataMlLabs.Lab3.Trainer.csproj" />
+  <Project Path="BigDataMlLabs.Lab3.Predictor/BigDataMlLabs.Lab3.Predictor.csproj" />
 </Solution>
