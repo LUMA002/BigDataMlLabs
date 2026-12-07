@@ -6,4 +6,5 @@
   <Project Path="BigDataMlLabs.Lab3.Trainer/BigDataMlLabs.Lab3.Trainer.csproj" />
   <Project Path="BigDataMlLabs.Lab3.Predictor/BigDataMlLabs.Lab3.Predictor.csproj" />
   <Project Path="BigDataMlLabs.Lab4.OnnxExporter/BigDataMlLabs.Lab4.OnnxExporter.csproj" />
+  <Project Path="BigDataMlLabs.Lab4.WebApi/BigDataMlLabs.Lab4.WebApi.csproj" />
 </Solution>
