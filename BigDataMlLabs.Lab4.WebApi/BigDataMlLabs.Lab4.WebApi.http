@@ -1,0 +1,51 @@
+@baseUrl = http://localhost:5104
+
+GET {{baseUrl}}/health
+
+### Potable water (balanced pH, low sulfate)
+POST {{baseUrl}}/predict
+Content-Type: application/json
+
+{
+  "ph": 6.8,
+  "hardness": 240,
+  "solids": 39000,
+  "chloramines": 9.5,
+  "sulfate": 190,
+  "conductivity": 375,
+  "organicCarbon": 11.4,
+  "trihalomethanes": 73,
+  "turbidity": 3.8
+}
+
+### Not potable water (high pH, sulfate, trihalomethanes)
+POST {{baseUrl}}/predict
+Content-Type: application/json
+
+{
+  "ph": 8.4,
+  "hardness": 225,
+  "solids": 22000,
+  "chloramines": 8.1,
+  "sulfate": 360,
+  "conductivity": 365,
+  "organicCarbon": 18.4,
+  "trihalomethanes": 100,
+  "turbidity": 4.6
+}
+
+### Missing sensor values
+POST {{baseUrl}}/predict
+Content-Type: application/json
+
+{
+  "ph": null,
+  "hardness": 195,
+  "solids": 21000,
+  "chloramines": 7.1,
+  "sulfate": null,
+  "conductivity": 420,
+  "organicCarbon": 14.0,
+  "trihalomethanes": 65,
+  "turbidity": 3.9
+}
